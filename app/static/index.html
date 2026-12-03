@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Tracker</title>
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5a3d'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23fffdf8' font-family='Georgia'%3EL%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">L</div>
+        <div>
+          <div class="brand-name">Ledger</div>
+          <div class="brand-sub">Private expense tracker</div>
+        </div>
+      </div>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+        <a href="#/transactions" data-route="transactions">Transactions</a>
+        <a href="#/import" data-route="import">Import <span class="badge hidden" id="pending-badge"></span></a>
+        <div class="group">Plan</div>
+        <a href="#/budgets" data-route="budgets">Budgets</a>
+        <a href="#/recurring" data-route="recurring">Subscriptions</a>
+        <a href="#/compare" data-route="compare">Compare months</a>
+        <div class="group">Tidy up</div>
+        <a href="#/rules" data-route="rules">Rules &amp; categories</a>
+        <a href="#/duplicates" data-route="duplicates">Duplicates <span class="badge hidden" id="dup-badge"></span></a>
+        <div class="group">Share</div>
+        <a href="#/reports" data-route="reports">Reports</a>
+        <a href="#/settings" data-route="settings">Settings</a>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="lock"><span aria-hidden="true">🔒</span><span>Runs only on this computer. Your data never leaves it.</span></div>
+      </div>
+    </aside>
+    <main id="view" tabindex="-1"></main>
+  </div>
+  <dialog id="dialog"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/static/vendor/chart.umd.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

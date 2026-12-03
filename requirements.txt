@@ -1,0 +1,5 @@
+# Runtime dependencies (all run locally; none of them send data anywhere)
+flask>=3.0
+openpyxl>=3.1
+pdfplumber>=0.11
+reportlab>=4.0
