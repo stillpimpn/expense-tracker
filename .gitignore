@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# your private data lives here; never commit it
+data/
+*.db
+*.db-journal
